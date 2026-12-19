@@ -1,11 +1,14 @@
 class AgentCompanion < Formula
   desc "Delegate from one coding agent CLI to another through a private MCP bridge"
   homepage "https://github.com/thangaram611/agent-companion"
-  url "https://github.com/thangaram611/agent-companion/archive/refs/tags/v1.2.0.tar.gz"
-  sha256 "e23663d62f3ccc026d5d9956909d4371e52fa095f97508f19cd268c8cf10ec6e"
+  url "https://github.com/thangaram611/agent-companion/archive/refs/tags/v1.3.0.tar.gz"
+  sha256 "24071064a8dde804fb26aaffa7d809988d4a508c9547d1caace621474257a920"
   license "MIT"
 
   depends_on "node"
+
+  # setup.sh, which registers OpenCode from this copy, reads JSON with jq.
+  uses_from_macos "jq", since: :sequoia
 
   def install
     cd "bridge-server" do
@@ -29,6 +32,8 @@ class AgentCompanion < Formula
       Each host installs the plugin with its own commands:
         agent-companion doctor   lists them for the hosts on this machine
         agent-companion setup    chooses a default companion
+      OpenCode can register this copy in place of a clone:
+        bash "#{opt_libexec}/setup.sh" --host opencode
     EOS
   end
 
