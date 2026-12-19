@@ -1,8 +1,8 @@
 class AgentCompanion < Formula
   desc "Delegate from one coding agent CLI to another through a private MCP bridge"
   homepage "https://github.com/thangaram611/agent-companion"
-  url "https://github.com/thangaram611/agent-companion/archive/refs/tags/v1.3.0.tar.gz"
-  sha256 "24071064a8dde804fb26aaffa7d809988d4a508c9547d1caace621474257a920"
+  url "https://github.com/thangaram611/agent-companion/archive/refs/tags/v1.3.1.tar.gz"
+  sha256 "53503bcef9811be1648ef2db3276c92bbb5d934bf25269da2c48b3470296316e"
   license "MIT"
 
   depends_on "node"
