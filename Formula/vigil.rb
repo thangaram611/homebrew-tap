@@ -1,8 +1,8 @@
 class Vigil < Formula
   desc "Keep a Mac awake while AI coding agents are working"
   homepage "https://github.com/thangaram611/vigil"
-  url "https://github.com/thangaram611/vigil/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "1cf564e636da650d8822a47877099b74231e8d378aa0b1ef2444540d8271886a"
+  url "https://github.com/thangaram611/vigil/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "c437892d30dd279dd6c13b207cf6b1cbb7682f3866cbaa69e7b59ef9c8181324"
   license "MIT"
 
   depends_on "rust" => :build
