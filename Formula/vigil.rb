@@ -1,8 +1,8 @@
 class Vigil < Formula
   desc "Keep a Mac awake while AI coding agents are working"
   homepage "https://github.com/thangaram611/vigil"
-  url "https://github.com/thangaram611/vigil/archive/refs/tags/v0.1.2.tar.gz"
-  sha256 "c53c5ecac4501f4c29af4da0ef172e54bd89e902e7e4e3c6c0795ee921fb36eb"
+  url "https://github.com/thangaram611/vigil/archive/refs/tags/v0.1.3.tar.gz"
+  sha256 "0b8b3c23d7e381f1eeec7964fb638c50c191664e0c048821e6186eb0ad5de7ab"
   license "MIT"
 
   depends_on "rust" => :build
@@ -29,9 +29,12 @@ class Vigil < Formula
       Run it again after every `brew upgrade vigil`: the daemon and the root helper
       stay as they were until then. It asks for your password.
 
-      Before `brew uninstall vigil`, run:
+      To remove Vigil:
         vigil uninstall
-      Homebrew cannot remove the root helper, the LaunchAgent or the log rotation rule.
+      It removes what `vigil setup` installed, and then this package. Until then
+      Homebrew refuses `brew uninstall vigil`: it cannot remove the root helper,
+      the LaunchAgent or the log rotation rule, so `vigil setup` installs
+      vigil-uninstall-first, which depends on vigil.
 
       The menu bar item is optional and needs SwiftBar:
         brew install --cask swiftbar

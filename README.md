@@ -28,4 +28,8 @@ Homebrew installs the `vigil` command and nothing else. `vigil setup` installs w
 
 Update with `brew upgrade vigil`, then `vigil setup` again: until then the menu bar says `Update`, and what runs is the version from before.
 
-Remove with `vigil uninstall`, then `brew uninstall vigil`, in that order. Homebrew cannot remove the root helper, the LaunchAgent or the log rotation rule.
+Remove with `vigil uninstall`. It removes what it installed, and then asks whether to remove this package too.
+
+### vigil-uninstall-first
+
+`vigil setup` installs this second formula, and `vigil uninstall` removes it. It holds one README and depends on `vigil`, so that Homebrew refuses `brew uninstall vigil` while Vigil is set up: Homebrew cannot remove the root helper, the LaunchAgent or the log rotation rule, and a formula has no uninstall step. There is no need to install or remove it yourself.
