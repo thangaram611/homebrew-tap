@@ -1,8 +1,8 @@
 class Vigil < Formula
   desc "Keep a Mac awake while AI coding agents are working"
   homepage "https://github.com/thangaram611/vigil"
-  url "https://github.com/thangaram611/vigil/archive/refs/tags/v0.1.3.tar.gz"
-  sha256 "0b8b3c23d7e381f1eeec7964fb638c50c191664e0c048821e6186eb0ad5de7ab"
+  url "https://github.com/thangaram611/vigil/archive/refs/tags/v0.1.4.tar.gz"
+  sha256 "4b3a777010d2bf5fd35fe080a5b17d6b7a09a8820ed8c810a92ab56940899e78"
   license "MIT"
 
   depends_on "rust" => :build
@@ -26,8 +26,10 @@ class Vigil < Formula
     <<~EOS
       Homebrew installed the vigil command and nothing else. To install what runs:
         vigil setup
-      Run it again after every `brew upgrade vigil`: the daemon and the root helper
-      stay as they were until then. It asks for your password.
+      It asks for your password. To upgrade both later, in one command:
+        vigil upgrade
+      After a `brew upgrade vigil` by hand, run `vigil setup` again: the daemon and
+      the root helper stay as they were until then.
 
       To remove Vigil:
         vigil uninstall
